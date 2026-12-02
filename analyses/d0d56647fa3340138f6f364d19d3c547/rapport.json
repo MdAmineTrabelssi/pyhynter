@@ -1,0 +1,121 @@
+{
+  "evenements_analyses": 22,
+  "alertes": [
+    {
+      "heure": "2026-01-01T00:01:09+00:00",
+      "source": "192.0.2.10",
+      "destination": "lab",
+      "type": "ssh",
+      "regle": "BF-001",
+      "severite": "haute",
+      "technique_possible": "T1110",
+      "nombre": 10,
+      "ioc": "192.0.2.10",
+      "preuves": [
+        {
+          "reference": "auth.log L1",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L2",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L3",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L4",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L5",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L6",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L7",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L8",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L9",
+          "valeur": "alice"
+        },
+        {
+          "reference": "auth.log L10",
+          "valeur": "alice"
+        }
+      ]
+    },
+    {
+      "heure": "2026-01-01T00:02:09+00:00",
+      "source": "192.0.2.30",
+      "destination": "LAB-WIN",
+      "type": "rdp",
+      "regle": "BF-002",
+      "severite": "haute",
+      "technique_possible": "T1110",
+      "nombre": 10,
+      "ioc": "192.0.2.30",
+      "preuves": [
+        {
+          "reference": "EVTX #1",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #2",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #3",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #4",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #5",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #6",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #7",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #8",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #9",
+          "valeur": "test-lab"
+        },
+        {
+          "reference": "EVTX #10",
+          "valeur": "test-lab"
+        }
+      ]
+    }
+  ],
+  "enrichissement": {
+    "192.0.2.10": {
+      "source": "hors ligne",
+      "statut": "inconnu"
+    },
+    "192.0.2.30": {
+      "source": "hors ligne",
+      "statut": "inconnu"
+    }
+  }
+}

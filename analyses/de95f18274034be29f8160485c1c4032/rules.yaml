@@ -1,0 +1,4 @@
+scan: {id: SC-001, seuil: 5, fenetre: 60, severite: moyenne, attack: T1046}
+ssh: {id: BF-001, seuil: 10, fenetre: 60, severite: haute, attack: T1110}
+rdp: {id: BF-002, seuil: 10, fenetre: 60, severite: haute, attack: T1110}
+dns: {id: DNS-001, seuil: 1, fenetre: 60, severite: moyenne, entropie: 3.8, longueur: 16, attack: T1071.004}

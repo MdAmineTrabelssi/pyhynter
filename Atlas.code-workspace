@@ -1,0 +1,22 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.testing.pytestEnabled": true
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "PyHunter Atlas",
+        "type": "debugpy",
+        "request": "launch",
+        "program": "/web.py",
+        "console": "integratedTerminal"
+      }
+    ]
+  }
+}

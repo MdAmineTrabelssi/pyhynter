@@ -1,0 +1,166 @@
+<meta charset=utf-8><title>PyHunter</title><main><h1>Rapport PyHunter</h1><p>26 événements analysables · 4 alertes</p><h2>2026-01-01T00:00:04+00:00 · SC-001 · scan</h2><pre>{
+  &quot;heure&quot;: &quot;2026-01-01T00:00:04+00:00&quot;,
+  &quot;source&quot;: &quot;192.0.2.10&quot;,
+  &quot;destination&quot;: &quot;192.0.2.20&quot;,
+  &quot;type&quot;: &quot;scan&quot;,
+  &quot;regle&quot;: &quot;SC-001&quot;,
+  &quot;severite&quot;: &quot;moyenne&quot;,
+  &quot;technique_possible&quot;: &quot;T1046&quot;,
+  &quot;nombre&quot;: 5,
+  &quot;ioc&quot;: &quot;192.0.2.10&quot;,
+  &quot;preuves&quot;: [
+    {
+      &quot;reference&quot;: &quot;PCAP #1&quot;,
+      &quot;valeur&quot;: 22
+    },
+    {
+      &quot;reference&quot;: &quot;PCAP #2&quot;,
+      &quot;valeur&quot;: 80
+    },
+    {
+      &quot;reference&quot;: &quot;PCAP #3&quot;,
+      &quot;valeur&quot;: 443
+    },
+    {
+      &quot;reference&quot;: &quot;PCAP #4&quot;,
+      &quot;valeur&quot;: 445
+    },
+    {
+      &quot;reference&quot;: &quot;PCAP #5&quot;,
+      &quot;valeur&quot;: 3389
+    }
+  ]
+}</pre><h2>2026-01-01T00:00:05+00:00 · DNS-001 · dns</h2><pre>{
+  &quot;heure&quot;: &quot;2026-01-01T00:00:05+00:00&quot;,
+  &quot;source&quot;: &quot;192.0.2.10&quot;,
+  &quot;destination&quot;: &quot;192.0.2.20&quot;,
+  &quot;type&quot;: &quot;dns&quot;,
+  &quot;regle&quot;: &quot;DNS-001&quot;,
+  &quot;severite&quot;: &quot;moyenne&quot;,
+  &quot;technique_possible&quot;: &quot;T1071.004&quot;,
+  &quot;nombre&quot;: 1,
+  &quot;ioc&quot;: &quot;a1b2c3d4e5f6g7h8.example.test&quot;,
+  &quot;preuves&quot;: [
+    {
+      &quot;reference&quot;: &quot;PCAP #6&quot;,
+      &quot;valeur&quot;: &quot;a1b2c3d4e5f6g7h8.example.test&quot;
+    }
+  ]
+}</pre><h2>2026-01-01T00:01:09+00:00 · BF-001 · ssh</h2><pre>{
+  &quot;heure&quot;: &quot;2026-01-01T00:01:09+00:00&quot;,
+  &quot;source&quot;: &quot;192.0.2.10&quot;,
+  &quot;destination&quot;: &quot;lab&quot;,
+  &quot;type&quot;: &quot;ssh&quot;,
+  &quot;regle&quot;: &quot;BF-001&quot;,
+  &quot;severite&quot;: &quot;haute&quot;,
+  &quot;technique_possible&quot;: &quot;T1110&quot;,
+  &quot;nombre&quot;: 10,
+  &quot;ioc&quot;: &quot;192.0.2.10&quot;,
+  &quot;preuves&quot;: [
+    {
+      &quot;reference&quot;: &quot;auth.log L1&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L2&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L3&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L4&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L5&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L6&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L7&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L8&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L9&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;auth.log L10&quot;,
+      &quot;valeur&quot;: &quot;alice&quot;
+    }
+  ]
+}</pre><h2>2026-01-01T00:02:09+00:00 · BF-002 · rdp</h2><pre>{
+  &quot;heure&quot;: &quot;2026-01-01T00:02:09+00:00&quot;,
+  &quot;source&quot;: &quot;192.0.2.30&quot;,
+  &quot;destination&quot;: &quot;LAB-WIN&quot;,
+  &quot;type&quot;: &quot;rdp&quot;,
+  &quot;regle&quot;: &quot;BF-002&quot;,
+  &quot;severite&quot;: &quot;haute&quot;,
+  &quot;technique_possible&quot;: &quot;T1110&quot;,
+  &quot;nombre&quot;: 10,
+  &quot;ioc&quot;: &quot;192.0.2.30&quot;,
+  &quot;preuves&quot;: [
+    {
+      &quot;reference&quot;: &quot;EVTX #1&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #2&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #3&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #4&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #5&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #6&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #7&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #8&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #9&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    },
+    {
+      &quot;reference&quot;: &quot;EVTX #10&quot;,
+      &quot;valeur&quot;: &quot;test-lab&quot;
+    }
+  ]
+}</pre><h2>Enrichissement</h2><pre>{
+  &quot;192.0.2.10&quot;: {
+    &quot;source&quot;: &quot;hors ligne&quot;,
+    &quot;statut&quot;: &quot;inconnu&quot;
+  },
+  &quot;192.0.2.30&quot;: {
+    &quot;source&quot;: &quot;hors ligne&quot;,
+    &quot;statut&quot;: &quot;inconnu&quot;
+  },
+  &quot;a1b2c3d4e5f6g7h8.example.test&quot;: {
+    &quot;source&quot;: &quot;hors ligne&quot;,
+    &quot;statut&quot;: &quot;inconnu&quot;
+  }
+}</pre></main>

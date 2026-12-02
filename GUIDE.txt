@@ -1,0 +1,11 @@
+PYHUNTER STUDIO | Guide Windows
+1. Extraire le ZIP. Installer Python 3.11 puis lancer Demarrer.cmd.
+2. Au premier demarrage, saisir la cle VirusTotal ou appuyer sur Entree pour le mode hors ligne. La cle saisie ici est chiffree par Windows pour ce compte sous %LOCALAPPDATA%\PyHunterStudio\vt.xml. Supprimer ce fichier pour remplacer la cle. La variable VT_API_KEY est prioritaire.
+3. Ouvrir http://127.0.0.1:8766 puis Nouvelle analyse. Pour interroger VirusTotal, cocher la case sous Regles de detection et VirusTotal.
+4. Les fichiers sont dans demo et telechargeables dans Bibliotheque de test. Avec les regles par defaut :
+scenario.pcap : scan TCP et DNS suspect (2)
+auth.log : dix echecs SSH (1)
+rdp.xml : dix evenements Windows synthetiques 4625 type 10 (1)
+normal.pcap et normal.log : temoins sous les seuils (0)
+Importer les trois premiers ensemble pour 4 alertes. Cliquer chaque alerte pour voir ses preuves, puis exporter HTML ou JSON.
+5. Ctrl+C arrete le serveur. README.md decrit le moteur CLI et la procedure de reponse.
